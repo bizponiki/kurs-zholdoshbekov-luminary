@@ -1,0 +1,9 @@
+{
+    "title": "My Favorite Tools for Creative Coding",
+    "slug": "my-favorite-tools-for-creative-coding",
+    "content": "Creative coding sits at the intersection of art and technology. It's where algorithms become visual poetry and data transforms into beauty. Here are the tools and resources I use most.\n\n## Code Editors\n\nA good editor is like a good pen — it disappears into the background and lets you focus on the work. I primarily use **VS Code** with a minimal theme and a handful of carefully chosen extensions.\n\n## Design Tools\n\n- **Figma** for UI design and prototyping\n- **Excalidraw** for quick sketches and diagrams\n- **Coolors.co** for generating color palettes\n\n## Creative Frameworks\n\nFor generative art and creative coding experiments:\n\n- **p5.js** — the go-to for creative coding in the browser\n- **Three.js** — when you need 3D\n- **GLSL shaders** — for pure GPU-powered visual magic\n\n## Typography Resources\n\nGreat type can elevate any project:\n\n- **Google Fonts** — free and incredibly diverse\n- **Font Pair** — curated font combinations\n- **Typescale** — for calculating harmonious type scales\n\n## The Creative Process\n\nMy process usually starts with a spark of inspiration — maybe a color combination I saw in nature, a pattern in architecture, or an interesting dataset. From there, I sketch rough ideas on paper before writing any code.\n\nThe magic happens in the iteration. Run the code, see what happens, tweak, repeat. Some of my best work has come from happy accidents during this loop.\n\n> Creativity is just connecting things. — Steve Jobs",
+    "category": "Creative",
+    "tags": "tools, creative-coding, design, resources",
+    "date": "2026-05-18",
+    "image": "uploads/hero-creative.png"
+}

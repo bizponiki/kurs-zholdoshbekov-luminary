@@ -1,0 +1,20 @@
+{
+    "title": "The Art of Building Simple Software",
+    "slug": "the-art-of-building-simple-software",
+    "content": "There's an elegance in simplicity that many developers overlook. In a world obsessed with the latest frameworks and libraries, sometimes the most powerful choice is to build something clean and minimal.\n\n## Why Simplicity Matters\n\nEvery line of code you write is a line of code someone has to maintain. The more dependencies you add, the more fragile your system becomes. Simple software is:\n\n- Easier to understand\n- Faster to deploy\n- Cheaper to maintain\n- More reliable over time\n\n## The PHP Philosophy\n\nPHP gets a lot of criticism, but there's a reason it powers a massive portion of the web. It's approachable, it's deployable anywhere, and it gets the job done without ceremony.\n\n> \"Perfection is achieved, not when there is nothing more to add, but when there is nothing left to take away.\" — Antoine de Saint-Exupéry\n\nThis blog itself is built with pure PHP — no framework, no database, just flat JSON files and clean code. It's fast, it's simple, and it works.\n\n## Getting Started\n\nIf you're building a personal project, resist the urge to over-engineer. Start with the simplest thing that could possibly work, then iterate. You'll be surprised how far simplicity can take you.",
+    "category": "Development",
+    "tags": "php, simplicity, software, clean-code",
+    "date": "2026-05-23",
+    "image": "uploads\/hero-software.png",
+    "_file": "the-art-of-building-simple-software.json",
+    "likes": [
+        "ernest"
+    ],
+    "comments": [
+        {
+            "user": "ernest",
+            "content": "very useful!",
+            "date": "2026-05-23 15:38:13"
+        }
+    ]
+}

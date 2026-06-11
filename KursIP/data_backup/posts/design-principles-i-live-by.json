@@ -1,0 +1,9 @@
+{
+    "title": "Design Principles I Live By",
+    "slug": "design-principles-i-live-by",
+    "content": "Good design isn't about following trends blindly — it's about understanding *why* certain patterns work and applying them intentionally. Here are the principles that guide my creative work.\n\n## 1. Clarity Over Cleverness\n\nThe best interface is one that needs no explanation. If a user has to think about how to navigate your site, you've already lost them. Every element should have a clear purpose.\n\n## 2. Whitespace is Your Friend\n\nNew designers tend to fill every pixel. Experienced designers know that empty space gives content room to breathe. It creates hierarchy, improves readability, and makes your design feel premium.\n\n## 3. Typography Makes or Breaks a Design\n\nYou can have a stunning color palette and beautiful imagery, but if your typography is off, the whole thing falls apart. Choose your fonts carefully, and pay attention to:\n\n- Line height (1.5–1.8 for body text)\n- Font size hierarchy\n- Letter spacing for headings\n- Contrast between heading and body fonts\n\n## 4. Consistency Builds Trust\n\nWhen colors, spacing, and interactions are consistent across your site, users develop a mental model of how things work. This builds confidence and trust.\n\n## 5. Animate With Purpose\n\nAnimations should guide attention and provide feedback — not distract. A subtle hover effect tells the user \"this is interactive.\" A page transition creates continuity. But gratuitous animation just gets in the way.\n\n> Design is not just what it looks like and feels like. Design is how it works. — Steve Jobs",
+    "category": "Design",
+    "tags": "design, ux, typography, principles",
+    "date": "2026-05-21",
+    "image": "uploads/hero-design.png"
+}

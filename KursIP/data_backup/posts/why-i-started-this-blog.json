@@ -1,0 +1,9 @@
+{
+    "title": "Why I Started This Blog",
+    "slug": "why-i-started-this-blog",
+    "content": "Every creator needs a space to think out loud. For years, I've been jotting down ideas in notebooks, bookmarking articles, and collecting insights — but never organizing them into something shareable. This blog changes that.\n\n## The Motivation\n\nI've always believed that writing clarifies thinking. When you try to explain an idea to someone else, you discover the gaps in your own understanding. A blog forces that discipline.\n\nBut it's more than just a learning tool. It's a **creative outlet**. In my day-to-day work, I solve practical problems. Here, I get to explore ideas freely — to wonder, to experiment, to share.\n\n## What You'll Find Here\n\nThis blog will cover a range of topics that interest me:\n\n- **Technology** — web development, programming languages, tools\n- **Design** — UI/UX principles, typography, color theory\n- **Creativity** — generative art, creative coding, inspiration\n- **Life** — reflections, book reviews, personal growth\n\n## The Tech Stack\n\nI built this blog with pure PHP and flat JSON files for storage. No database, no framework — just clean, simple code. It loads fast, it's easy to deploy, and it does exactly what I need.\n\nSometimes the best tool is the simplest one.\n\n## Let's Connect\n\nIf anything I write resonates with you, I'd love to hear about it. Drop me a message on social media or just keep reading. Thanks for being here.",
+    "category": "Personal",
+    "tags": "blogging, personal, writing, introduction",
+    "date": "2026-05-15",
+    "image": ""
+}
